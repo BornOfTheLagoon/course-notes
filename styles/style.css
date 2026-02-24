@@ -1,0 +1,99 @@
+/* Universal Styles */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: montserrat;
+    src: url("fonts/montserrat.ttf");
+}
+
+@font-face {
+    font-family: merriweather;
+    src: url("fonts/merriweather.ttf");
+}
+
+h1{
+    font-family: merriweather, sans-serif;
+}
+
+/* Nav Bar */
+
+.nav-list{
+    list-style-type: none;
+    margin: 0; 
+    padding: 0; 
+    display: flex; 
+    background-color: #32292f; 
+}
+
+.nav-list li a{
+    display: block; 
+    color: #D1E3DD; 
+    font-family: montserrat, sans-serif; 
+    padding: 14px 16px; 
+    text-decoration: none; 
+}
+
+.nav-list li a:hover{
+    background-color: #575366; 
+}
+
+/* Containers */
+
+.container{
+    border: 1px solid #575366;
+    display: flex;
+    width: 50%;
+    justify-content: center;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+    flex-direction: column;
+}
+
+.container h2{
+    margin-bottom: 20px;
+}
+
+.container h1{
+    margin-bottom: 20px;
+}
+
+.container a{
+    text-decoration: none;
+    font-family: montserrat, sans-serif;
+}
+
+.container-child{
+    display: flex;
+    justify-content: center;
+}
+
+/* Page Header */
+
+.header{
+    width: 50%;
+    margin: 20px auto;
+    text-align: center;
+}
+
+/* Images */
+
+.img{
+    padding-top: 20px;
+    width: 50%;
+    height: 200px;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.img img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
