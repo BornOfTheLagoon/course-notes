@@ -68,11 +68,6 @@ h1{
     font-family: montserrat, sans-serif;
 }
 
-/*.container-child{
-    display: flex;
-    justify-content: center;
-} */
-
 /* Page Header */
 
 .header{
@@ -96,4 +91,5 @@ h1{
     height: auto;
     display: block;
 }
+
 
